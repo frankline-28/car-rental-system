@@ -1,0 +1,36 @@
+const styles = {
+  container: {
+    height: "100vh",
+    display: "flex",
+    justifyContent: "center",
+    alignItems: "center",
+    background: "#f4f4f4",
+  },
+  form: {
+    background: "#fff",
+    padding: "30px",
+    borderRadius: "10px",
+    width: "300px",
+    boxShadow: "0 0 10px rgba(0,0,0,0.1)",
+    display: "flex",
+    flexDirection: "column",
+  },
+  title: {
+    textAlign: "center",
+    marginBottom: "20px",
+  },
+  input: {
+    marginBottom: "15px",
+    padding: "10px",
+    borderRadius: "5px",
+    border: "1px solid #ccc",
+  },
+  button: {
+    padding: "10px",
+    background: "#0070f3",
+    color: "#fff",
+    border: "none",
+    borderRadius: "5px",
+    cursor: "pointer",
+  }
+};
